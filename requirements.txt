@@ -1,7 +1,1 @@
-numpy
-pandas
-matplotlib
-plotly
-seaborn
-gunicorn
-streamlit
+v

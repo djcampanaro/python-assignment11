@@ -1,0 +1,10 @@
+Static and interactive visualizations both have their place in communicating data. Static examples can be a quick slice
+of information when there is not much time to get the data ready. Interactive visualizations can be helpful in understanding
+the data by allowing the user to manipulate how it is presented. This gives them the opportunity to find their own insights
+as well.
+
+Dashboards are great for conveying data as they make the information understandable. Using visuals along with the data brings
+can effectively communicate one's findings and further support one's analysis.
+
+Plotly is an effective tool in professional settings because it allows both static and interactive visualizations in a fairly
+easy to use library. It can be used in a quick and simple manner or provide more depth with complicated charts if necessary.
